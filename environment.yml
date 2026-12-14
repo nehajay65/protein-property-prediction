@@ -1,0 +1,20 @@
+name: ppp
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - jupyter
+  - openpyxl          # reading the Jain et al. supplementary tables
+  - pytest
+  - pip
+  - pip:
+      # Phase 1 does not need these. Install when you reach the embedding step.
+      - torch
+      - transformers
+      - wandb           # experiment tracking; see item 10 of the skills list
